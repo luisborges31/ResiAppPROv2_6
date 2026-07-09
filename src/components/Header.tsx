@@ -1,4 +1,6 @@
 import { Sun, Moon, HelpCircle, Sparkles, BookOpen, Calculator, DollarSign, Archive, Award, Heart, ClipboardCheck, Ruler } from "lucide-react";
+import resiappLogo from "../assets/images/resiapp_logo_1783515799842.jpg";
+
 interface HeaderProps {
   darkMode: boolean;
   setDarkMode: (dark: boolean) => void;
@@ -23,7 +25,7 @@ export default function Header({
           <div className="flex items-center gap-3.5 w-full md:w-auto justify-center md:justify-start">
             <div className="relative flex items-center justify-center w-11 h-11 rounded-xl border border-[#EFE9DC] dark:border-[#2A201E] bg-white dark:bg-[#1C1513] shadow-inner overflow-hidden group shrink-0">
               <img 
-                src="/src/assets/images/resiapp_logo_1783515799842.jpg" 
+                src={resiappLogo} 
                 alt="ResiApp Logo"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
                 referrerPolicy="no-referrer"

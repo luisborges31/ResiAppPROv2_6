@@ -31,6 +31,7 @@ import SavedProjects from "./components/SavedProjects";
 import ExportQuote from "./components/ExportQuote";
 import CuringChecklist from "./components/CuringChecklist";
 import CollapsiblePanel from "./components/CollapsiblePanel";
+import resinBackground from "./assets/images/resin_background_1783515819366.jpg";
 
 import { SavedProject, ResinPreset } from "./types";
 import { calculateProjectCosts } from "./utils/calculations";
@@ -323,7 +324,7 @@ export default function App() {
         {/* Full-bleed background image */}
         <div 
           className="absolute inset-0 bg-cover bg-center opacity-[0.04] dark:opacity-[0.07] mix-blend-luminosity dark:mix-blend-overlay transition-opacity duration-500"
-          style={{ backgroundImage: "url('/src/assets/images/resin_background_1783515819366.jpg')" }}
+          style={{ backgroundImage: `url(${resinBackground})` }}
         />
         {/* Warm sunset color overlays */}
         <div className="absolute top-10 -left-20 w-96 h-96 rounded-full bg-gradient-to-tr from-[#FF5733]/15 to-[#FFC300]/15 blur-[90px]" />
