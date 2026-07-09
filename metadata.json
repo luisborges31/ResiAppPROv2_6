@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ResiApp Pro",
+  "description": "Cotizador inteligente y analizador de viabilidad financiera para artistas, educadores y talleres de resina epóxica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
